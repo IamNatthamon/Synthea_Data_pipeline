@@ -1,0 +1,129 @@
+scenario,table,field,original,corrupted,healable
+missing_value,patients,FIRST,Dorothy355,,True
+missing_value,patients,FIRST,Mayte822,,True
+missing_value,patients,FIRST,Lakenya863,,True
+missing_value,patients,FIRST,Melodee943,,True
+missing_value,patients,FIRST,Naida467,,True
+missing_value,patients,FIRST,Clair921,,True
+missing_value,patients,FIRST,Eddie505,,True
+missing_value,patients,FIRST,Winford225,,True
+missing_value,patients,FIRST,Sixta311,,True
+missing_value,patients,FIRST,Ta701,,True
+missing_value,patients,FIRST,Teodoro374,,True
+missing_value,patients,FIRST,Theodora872,,True
+missing_value,patients,LAST,Ochoa950,,True
+missing_value,patients,LAST,Borer986,,True
+missing_value,patients,LAST,Mertz280,,True
+missing_value,patients,LAST,Prosacco716,,True
+missing_value,patients,LAST,Orellana194,,True
+missing_value,patients,LAST,Sipes176,,True
+missing_value,patients,LAST,Gleason633,,True
+missing_value,patients,LAST,Witting912,,True
+missing_value,patients,LAST,Hermiston71,,True
+missing_value,patients,LAST,Legros616,,True
+missing_value,patients,GENDER,M,,True
+missing_value,patients,GENDER,F,,True
+missing_value,patients,GENDER,M,,True
+missing_value,patients,GENDER,M,,True
+missing_value,patients,GENDER,M,,True
+missing_value,patients,GENDER,F,,True
+missing_value,patients,GENDER,F,,True
+missing_value,patients,GENDER,M,,True
+invalid_value,patients,GENDER,F,MALE,True
+invalid_value,patients,GENDER,F,FEMALE,True
+invalid_value,patients,GENDER,F,male,True
+invalid_value,patients,GENDER,M,female,True
+invalid_value,patients,GENDER,F,Other,True
+invalid_value,patients,GENDER,F,Unknown,True
+invalid_value,patients,GENDER,M,N/A,True
+invalid_value,patients,GENDER,F,X,True
+schema_corruption,patients,BIRTHDATE,2016-05-04,04/05/2016,True
+schema_corruption,patients,BIRTHDATE,1997-07-30,30/07/1997,True
+schema_corruption,patients,BIRTHDATE,2007-10-05,05/10/2007,True
+schema_corruption,patients,BIRTHDATE,2020-01-06,06/01/2020,True
+schema_corruption,patients,BIRTHDATE,1969-03-24,24/03/1969,True
+schema_corruption,patients,BIRTHDATE,1989-04-30,30/04/1989,True
+invalid_value,patients,BIRTHDATE,1992-03-23,2028-08-19,False
+invalid_value,patients,BIRTHDATE,1947-11-26,2027-07-13,False
+invalid_value,patients,BIRTHDATE,1939-06-11,2030-03-17,False
+invalid_value,patients,BIRTHDATE,2018-09-29,2027-11-02,False
+invalid_value,patients,BIRTHDATE,1996-10-18,2027-07-20,False
+invalid_value,patients,BIRTHDATE,1939-06-11,1854-07-28,False
+invalid_value,patients,BIRTHDATE,1950-02-28,1895-10-27,False
+invalid_value,patients,BIRTHDATE,1954-10-26,1851-03-09,False
+duplicate_record,patients,Id,dcdc32d2-4c93-4509-b9e0-be4c5b5744eb,dcdc32d2-4c93-4509-b9e0-be4c5b5744eb,True
+duplicate_record,patients,Id,32fbdecd-7987-4efb-9b6e-4c8e460cbd66,32fbdecd-7987-4efb-9b6e-4c8e460cbd66,True
+duplicate_record,patients,Id,716348ff-0af1-48b6-9c08-2907772ba5bc,716348ff-0af1-48b6-9c08-2907772ba5bc,True
+duplicate_record,patients,Id,a49b8342-1954-48dc-9322-24bbfe3662c5,a49b8342-1954-48dc-9322-24bbfe3662c5,True
+invalid_value,patients,HEALTHCARE_EXPENSES,158671.51,-158671.51,True
+invalid_value,patients,HEALTHCARE_EXPENSES,1032236.88,-1032236.88,True
+invalid_value,patients,HEALTHCARE_EXPENSES,1669076.91,-1669076.91,True
+invalid_value,patients,HEALTHCARE_EXPENSES,1421445.21,-1421445.21,True
+duplicate_record,encounters,Id,2096fb44-8256-43f2-b5c0-be51464cf3a8,fdac4158-7895-4a7f-9613-c8378e9bd262,True
+duplicate_record,encounters,Id,e5c5d8a5-f79b-4aec-849c-626f5dcc53e6,01ab8740-6bd5-43f9-bb10-4f6fe35ac72f,True
+duplicate_record,encounters,Id,755509d5-9704-4ee4-8c3a-227befffd465,71d5ebe9-4e91-44d4-aff5-b55cb7571d17,True
+duplicate_record,encounters,Id,436a97c8-d4d1-4ef8-9430-0fd323b4734a,c103a14d-da30-494c-b00f-6a6e24e9c94d,True
+referential_integrity,encounters,PATIENT,[valid],f80f8ff9-fca6-4bcb-a71a-6458a2f9d0eb,False
+referential_integrity,encounters,PATIENT,[valid],4a328a45-5cb8-4db0-a389-82dc439f7e3e,False
+referential_integrity,encounters,PATIENT,[valid],dd808dff-0962-4a02-8d5a-1e65b8ab681a,False
+referential_integrity,encounters,PATIENT,[valid],e68eead5-241b-437e-871b-dc9934c012c2,False
+referential_integrity,encounters,PATIENT,[valid],165a05a6-ace6-4972-b944-439e8d302fac,False
+referential_integrity,encounters,PATIENT,[valid],ff13e34d-2ea4-4969-b243-e7b094268d6f,False
+temporal_error,encounters,START,2016-03-12T06:11:10Z,2027-09-07T22:35:18Z,False
+temporal_error,encounters,START,2001-02-23T17:51:46Z,2028-01-01T22:35:18Z,False
+temporal_error,encounters,START,2010-05-14T08:37:29Z,2027-07-14T22:35:18Z,False
+temporal_error,encounters,START,1982-11-20T20:06:53Z,2027-09-25T22:35:18Z,False
+invalid_value,conditions,CODE,44054006,ICD-INVALID,False
+invalid_value,conditions,CODE,84757009,ABC-XXX-999,False
+invalid_value,conditions,CODE,444814009,UNKNOWN_CODE,False
+invalid_value,conditions,CODE,195662009,9999999999,False
+invalid_value,conditions,CODE,15777000,---,False
+referential_integrity,conditions,ENCOUNTER,[valid],2164d46e-76a1-421d-a887-035c9624c065,False
+referential_integrity,conditions,ENCOUNTER,[valid],c1338302-4a71-4812-b729-a3b2ba578c5e,False
+referential_integrity,conditions,ENCOUNTER,[valid],22394d1d-7e11-475a-8441-6703c070b132,False
+referential_integrity,conditions,ENCOUNTER,[valid],8e0b3a7a-45b9-4575-9357-b66d747be11c,False
+referential_integrity,conditions,ENCOUNTER,[valid],e68af21d-9af8-4b1c-8f09-2a083a781353,False
+temporal_error,conditions,START,2018-07-23,2016-12-23,False
+temporal_error,conditions,START,1961-05-27,1941-05-23,False
+temporal_error,conditions,START,1981-04-15,1979-03-15,False
+missing_value,medications,DESCRIPTION,Atenolol 50 MG / Chlorthalidone 25 MG Oral Tablet,,True
+missing_value,medications,DESCRIPTION,Simvastatin 10 MG Oral Tablet,,True
+missing_value,medications,DESCRIPTION,Simvastatin 10 MG Oral Tablet,,True
+missing_value,medications,DESCRIPTION,120 ACTUAT Fluticasone propionate 0.044 MG/ACTUAT Metered Do,,True
+missing_value,medications,DESCRIPTION,120 ACTUAT Fluticasone propionate 0.044 MG/ACTUAT Metered Do,,True
+missing_value,medications,DESCRIPTION,Verapamil Hydrochloride 40 MG,,True
+missing_value,medications,DESCRIPTION,Hydrochlorothiazide 25 MG Oral Tablet,,True
+missing_value,medications,DESCRIPTION,PACLitaxel 100 MG Injection,,True
+missing_value,medications,DESCRIPTION,120 ACTUAT Fluticasone propionate 0.044 MG/ACTUAT Metered Do,,True
+missing_value,medications,DESCRIPTION,Hydrochlorothiazide 25 MG Oral Tablet,,True
+invalid_value,medications,TOTALCOST,483.48,-483.48,True
+invalid_value,medications,TOTALCOST,263.49,-263.49,True
+invalid_value,medications,TOTALCOST,39.59,-39.59,True
+invalid_value,medications,TOTALCOST,3161.88,-3161.88,True
+invalid_value,medications,TOTALCOST,4860.99,-4860.99,True
+invalid_value,medications,TOTALCOST,633.24,-633.24,True
+referential_integrity,medications,PATIENT,[valid],f131d165-27de-4f6c-bf7e-1b34c7b13385,False
+referential_integrity,medications,PATIENT,[valid],d97cc876-c3ff-4868-a974-0b1e36389397,False
+referential_integrity,medications,PATIENT,[valid],c9e2d405-dca4-4b5a-8812-76b15c93389e,False
+referential_integrity,medications,PATIENT,[valid],73c65bb1-6802-4847-86fa-efe6d77fc14d,False
+referential_integrity,medications,PATIENT,[valid],183f228e-0b59-4c30-b087-38c152756ce1,False
+invalid_value,medications,DESCRIPTION,Simvastatin 10 MG Oral Tablet,DRUG_XYZ_UNKNOWN,True
+invalid_value,medications,DESCRIPTION,PACLitaxel 100 MG Injection,###ERROR###,True
+invalid_value,medications,DESCRIPTION,24 HR Metformin hydrochloride 500 MG Extended Release Oral T,N/A,True
+invalid_value,medications,DESCRIPTION,NDA020503 200 ACTUAT Albuterol 0.09 MG/ACTUAT Metered Dose I,NULL,True
+outlier,observations,VALUE(HR),92.0,396,False
+outlier,observations,VALUE(HR),92.0,441,False
+outlier,observations,VALUE(HR),90.0,415,False
+outlier,observations,VALUE(Temp),37.6,22.1,False
+outlier,observations,VALUE(Temp),37.5,24.9,False
+outlier,observations,VALUE(Temp),38.0,47.3,False
+outlier,observations,VALUE(SBP),116.0,317,False
+outlier,observations,VALUE(SBP),114.0,359,False
+outlier,observations,VALUE(SBP),113.0,356,False
+outlier,observations,VALUE(Weight),74.3,0.3,False
+outlier,observations,VALUE(Weight),9.1,523.0,False
+outlier,observations,VALUE(Weight),101.3,0.8,False
+outlier,observations,VALUE(HR_border),92.0,271,True
+outlier,observations,VALUE(HR_border),92.0,293,True
+outlier,observations,VALUE(HR_border),90.0,277,True
+outlier,observations,VALUE(HR_border),86.0,253,True

@@ -1,0 +1,36 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# macOS
+.DS_Store
+
+# Runtime logs
+spark/logs/
+logs/
+
+# Runtime-generated data (quarantine/repaired/reports written by pipeline)
+include/data/synthea/quarantine/
+include/data/synthea/repaired/
+include/data/synthea/reports/
+
+# Chaos test artifacts
+include/data/synthea/reports/batch_summary_*.json
+
+# Archived backups
+archive/
+warehouse/
+
+# Database backup dumps
+*.sql.bak
+*.backup.sql
+
+# Environment
+.env

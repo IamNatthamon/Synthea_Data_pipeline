@@ -1,0 +1,21 @@
+# ── Spark / Airflow workers ──────────────────────────────────────────────────
+# pyspark is ONLY required by:
+#   spark/monitoring/*, spark/dq/*, spark/jobs/*, spark/marts/*, spark/lakehouse/*
+# It must NOT be installed in the Streamlit/AI container.
+# The Streamlit service (docker-compose.yaml) installs its own minimal deps.
+pyspark
+
+# ── AI / Streamlit layer (shared subset) ────────────────────────────────────
+pandas
+psycopg2
+psycopg2-binary
+requests
+streamlit
+networkx
+pgvector
+
+# ── Airflow providers ────────────────────────────────────────────────────────
+apache-airflow-providers-smtp
+
+# ── Misc utilities ───────────────────────────────────────────────────────────
+utils
