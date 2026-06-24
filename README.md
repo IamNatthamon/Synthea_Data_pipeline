@@ -36,7 +36,6 @@ curl -X POST http://localhost:8080/api/v2/dags/self_healing_synthea_basic/dagRun
   -d '{"conf": {"batch_id": "batch_corrupt"}}'
 ```
 
-See [Full Installation](#8-installation) for step-by-step details.
 
 ---
 
